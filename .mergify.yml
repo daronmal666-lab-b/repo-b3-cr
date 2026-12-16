@@ -1,0 +1,7 @@
+# HackerOne research (daronmal666): Conflict Resolution test.
+conflict_resolvers:
+  - auto: true
+
+queue_rules:
+  - name: default
+    merge_method: merge
