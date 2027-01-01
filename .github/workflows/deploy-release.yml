@@ -1,0 +1,14 @@
+name: deploy-release
+on:
+  push:
+    branches: ['release/**']
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "DEPLOY ref=$GITHUB_REF_NAME sha=$GITHUB_SHA actor=$GITHUB_ACTOR"
+          cat app.txt
